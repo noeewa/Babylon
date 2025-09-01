@@ -3,6 +3,12 @@
   text-align: center;
   height: fit-content;
   overflow: hidden;
+  flex-direction: column;
+  overflow: hidden;
+}
+html {
+  overflow: -moz-hidden-unscrollable;
+  overflow: hidden;
 }
 .fc {
   width: fit-content;
